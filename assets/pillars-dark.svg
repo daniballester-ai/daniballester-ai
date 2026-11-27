@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 168" width="920" height="168" role="img" aria-label="Doctoral Research Framework at GameLab and Metrópole IA">
+  <rect x="1" y="1" width="918" height="166" rx="12" fill="#13111C" stroke="#31274F"/>
+
+  <!-- Pillar 1 -->
+  <rect x="18" y="16" width="280" height="76" rx="8" fill="#1B162B" stroke="#4C3A7A"/>
+  <text x="32" y="36" fill="#C4B5FD" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8">BEHAVIORAL FOUNDATION</text>
+  <text x="32" y="56" fill="#FAF8F5" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700">Motivational &amp; Affective Science</text>
+  <text x="32" y="75" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="11">M.Sc. Psychobiology (N = 340) · Neuroscience</text>
+
+  <!-- Pillar 2 -->
+  <rect x="320" y="16" width="280" height="76" rx="8" fill="#1B162B" stroke="#4C3A7A"/>
+  <text x="334" y="36" fill="#C4B5FD" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8">COMPUTATIONAL CORE</text>
+  <text x="334" y="56" fill="#FAF8F5" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700">Multi-Agent LLMs &amp; RAG</text>
+  <text x="334" y="75" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="11">Cognitive Computing @ Metrópole IA (UFRN)</text>
+
+  <!-- Pillar 3 -->
+  <rect x="622" y="16" width="280" height="76" rx="8" fill="#1B162B" stroke="#4C3A7A"/>
+  <text x="636" y="36" fill="#C4B5FD" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8">EXPERIMENTAL ARENA</text>
+  <text x="636" y="56" fill="#FAF8F5" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700">Interactive &amp; Gamified Systems</text>
+  <text x="636" y="75" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="11">Human-Centered Simulation @ GameLab (IMD)</text>
+
+  <!-- Connectors -->
+  <g stroke="#A78BFA" stroke-width="1.5" fill="none">
+    <path d="M 158 92 L 158 106 L 460 106 L 460 116"/>
+    <path d="M 460 92 L 460 116"/>
+    <path d="M 762 92 L 762 106 L 460 106"/>
+  </g>
+
+  <!-- Synthesis Bar -->
+  <rect x="18" y="116" width="884" height="38" rx="8" fill="#6D28D9"/>
+  <text x="460" y="140" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">Behavioral Digital Twins &amp; Generative Human Behavior Simulation  ·  GameLab &amp; Metrópole IA (IMD/UFRN)</text>
+</svg>
